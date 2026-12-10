@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to Supraja Main Branch
+=======
+Welcome to Supraja Feature Branch
+>>>>>>> supraja-conflict-feature
