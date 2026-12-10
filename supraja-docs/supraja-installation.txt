@@ -1,1 +1,3 @@
 Supraja Git Installation Guide
+Step 5: Push Supraja changes to GitHub
+Step 6: Create Supraja Pull Request
